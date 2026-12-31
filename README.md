@@ -8,7 +8,7 @@
 >
 > **Download:** [rustyfiles-airdrop-setup.exe](https://github.com/Pillepalle900/rustyfiles-airdrop/releases) (Windows x64, not signed). It sets up a Wi-Fi driver and a
 > certificate for it on your PC, needs administrator rights and a [supported Wi-Fi card](https://github.com/zheznanohana/nekodrop/blob/v3.8.6/docs/COMPATIBILITY.md),
-> and is experimental: create a restore point first. Problems with this fork belong in [its own issues](https://github.com/Pillepalle900/rustyfiles-airdrop/issues), not the original's.
+> so create a restore point first. AirDrop works with a real iPhone on a MediaTek MT7921 card; other cards have not been tried with this fork. Problems with this fork belong in [its own issues](https://github.com/Pillepalle900/rustyfiles-airdrop/issues), not the original's.
 >
 > **Credits:** AirDrop is done by [nekodrop](https://github.com/zheznanohana/nekodrop) 3.8.6 (GPL-2.0, with GPL-3.0 parts), a separate program that the setup
 > installs unchanged; its source code is attached to every release here. [MultiDrop](https://github.com/digitaldanis/multidrop) showed how to work
