@@ -27056,5 +27056,113 @@
   "key": "Windows cannot do this with \"{name}\": a name that ends with a dot or a space, or is the name of a device, leads it to another item. Rename it first.",
   "tr": "Windows cannot do this with \"{name}\": a name that ends with a dot or a space, or is the name of a device, leads it to another item. Rename it first.",
   "en": "Windows cannot do this with \"{name}\": a name that ends with a dot or a space, or is the name of a device, leads it to another item. Rename it first."
+ },
+ {
+  "id": "17aa35da",
+  "key": "Telefona gönder",
+  "tr": "Telefona gönder",
+  "en": "Send to phone"
+ },
+ {
+  "id": "7123637e",
+  "key": "Kodu telefonun kamerasıyla tarayın. Telefon bu bilgisayarla aynı Wi-Fi ağında olmalı. Dosyalar bu pencere açık kaldıkça indirilebilir.",
+  "tr": "Kodu telefonun kamerasıyla tarayın. Telefon bu bilgisayarla aynı Wi-Fi ağında olmalı. Dosyalar bu pencere açık kaldıkça indirilebilir.",
+  "en": "Scan the code with the phone's camera. The phone must be on the same Wi-Fi as this PC. The files can be downloaded while this window is open."
+ },
+ {
+  "id": "40ff396e",
+  "key": "Tek seferde en çok 1000 dosya gönderilebilir.",
+  "tr": "Tek seferde en çok 1000 dosya gönderilebilir.",
+  "en": "At most 1000 files can be sent at once."
+ },
+ {
+  "id": "d9d9034f",
+  "key": "Dosyalar telefona sunulamadı.",
+  "tr": "Dosyalar telefona sunulamadı.",
+  "en": "The files could not be offered to the phone."
+ },
+ {
+  "id": "312a0701",
+  "key": "AirDrop açılıyor…",
+  "tr": "AirDrop açılıyor…",
+  "en": "Turning AirDrop on…"
+ },
+ {
+  "id": "6cfc22bb",
+  "key": "Cihaz seçin. Göndermek için iPhone'da AirDrop'u \"Herkes (10 dakika)\" yapın ve ekranı açık tutun.",
+  "tr": "Cihaz seçin. Göndermek için iPhone'da AirDrop'u \"Herkes (10 dakika)\" yapın ve ekranı açık tutun.",
+  "en": "Choose a device. On the iPhone, set AirDrop to \"Everyone for 10 Minutes\" and keep the screen on."
+ },
+ {
+  "id": "226cd904",
+  "key": "Telefonda kabul edilmesi bekleniyor…",
+  "tr": "Telefonda kabul edilmesi bekleniyor…",
+  "en": "Waiting for the phone to accept…"
+ },
+ {
+  "id": "7b8e6f14",
+  "key": "Gönderiliyor…",
+  "tr": "Gönderiliyor…",
+  "en": "Sending…"
+ },
+ {
+  "id": "c3973a22",
+  "key": "Gönderildi.",
+  "tr": "Gönderildi.",
+  "en": "Sent."
+ },
+ {
+  "id": "998c8072",
+  "key": "AirDrop klasör gönderemez. Yalnızca dosya seçin.",
+  "tr": "AirDrop klasör gönderemez. Yalnızca dosya seçin.",
+  "en": "AirDrop cannot send folders. Select files only."
+ },
+ {
+  "id": "c470ba4f",
+  "key": "Gönderilemedi.",
+  "tr": "Gönderilemedi.",
+  "en": "It could not be sent."
+ },
+ {
+  "id": "4044d95b",
+  "key": "AirDrop kullanılamıyor.",
+  "tr": "AirDrop kullanılamıyor.",
+  "en": "AirDrop is not available."
+ },
+ {
+  "id": "ef6d203c",
+  "key": "Bu pencere açıkken Wi-Fi bağlantısı kesilebilir. Kapatınca geri gelir.",
+  "tr": "Bu pencere açıkken Wi-Fi bağlantısı kesilebilir. Kapatınca geri gelir.",
+  "en": "Wi-Fi may disconnect while this window is open. It comes back when you close it."
+ },
+ {
+  "id": "9dfbeb12",
+  "key": "Bu bilgisayar AirDrop'ta görünüyor. Telefonda Paylaş > AirDrop'a dokunup bu bilgisayarı seçin.",
+  "tr": "Bu bilgisayar AirDrop'ta görünüyor. Telefonda Paylaş > AirDrop'a dokunup bu bilgisayarı seçin.",
+  "en": "This PC can be seen in AirDrop. On the phone tap Share > AirDrop and choose this PC."
+ },
+ {
+  "id": "5e7eb24e",
+  "key": "Alınıyor…",
+  "tr": "Alınıyor…",
+  "en": "Receiving…"
+ },
+ {
+  "id": "0466062c",
+  "key": "Alındı:",
+  "tr": "Alındı:",
+  "en": "Received:"
+ },
+ {
+  "id": "285e6a67",
+  "key": "Alınamadı.",
+  "tr": "Alınamadı.",
+  "en": "It did not arrive."
+ },
+ {
+  "id": "54ebe8fb",
+  "key": "QR kodu",
+  "tr": "QR kodu",
+  "en": "QR code"
  }
 ]

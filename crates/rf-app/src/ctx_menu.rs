@@ -1594,6 +1594,8 @@ pub enum BarMenu {
     Extract,
     /// The optional Ferry button: the "Ferry ile gönder" submenu for the selection, the devices nearby in one click.
     Ferry,
+    /// The "Send to phone" button: AirDrop or a QR code.
+    Phone,
 }
 
 impl FolderView {
@@ -1660,6 +1662,14 @@ impl FolderView {
                     return;
                 }
                 crate::ferry::menu_items(&sel, cx)
+            }
+            BarMenu::Phone => {
+                let mut sel = self.selection_paths();
+                // (what is inside an archive is no file yet; AirDrop can still receive)
+                if sel.iter().any(|p| crate::archive_view::split(p).is_some() && !p.exists()) {
+                    sel.clear();
+                }
+                crate::phone::menu_items(sel)
             }
             BarMenu::More(no_room) => {
                 // (what it holds: `MORE_KEYS`, less what `more_left_out` takes away)

@@ -258,6 +258,7 @@ icons! {
     SkipBack => "skip-back",
     SkipForward => "skip-forward",
     SlidersHorizontal => "sliders-horizontal",
+    Smartphone => "smartphone",
     Snowflake => "snowflake",
     Sparkles => "sparkles",
     SquareArrowOutUpRight => "square-arrow-out-up-right",

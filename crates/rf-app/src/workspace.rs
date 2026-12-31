@@ -11049,6 +11049,8 @@ impl Workspace {
                                 crate::toolbar_layout::Look::Icon, cx, |this, _, cx| this.toggle_preview(cx));
                             h_flex().flex_shrink_0().child(sep()).child(button).into_any_element()
                         }),
+                        // (without a selection too: AirDrop receives)
+                        "phone" => on("phone").then(|| drop("cb-phone", L::Smartphone, None, "Telefona gönder", true, crate::toolbar_layout::Look::Icon, cx, |_, _| crate::ctx_menu::BarMenu::Phone).into_any_element()),
                         _ => None,
                     };
                     els.extend(el);

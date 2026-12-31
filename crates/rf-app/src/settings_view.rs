@@ -2007,6 +2007,7 @@ fn toolbar_icon_of(key: &str) -> L {
         "sort" => L::ArrowUpDown,
         "view" => L::LayoutGrid,
         "preview" => L::PanelRight,
+        "phone" => L::Smartphone,
         _ => L::Settings,
     }
 }
@@ -6292,7 +6293,7 @@ fn appearance(p: &Palette, s: &Settings, cx: &mut App) -> Vec<AnyElement> {
         move || {
             use crate::toolbar_layout::{Look, SEP};
             // (key, id, label, off unless asked for)
-            const BUTTONS: [(&str, &str, &str, bool); 41] = [
+            const BUTTONS: [(&str, &str, &str, bool); 42] = [
                 ("new", "tb-new", "Yeni", false),
                 ("newfolder", "tb-newfolder", "Yeni klasör", true),
                 ("cut", "tb-cut", "Kes", false),
@@ -6333,6 +6334,7 @@ fn appearance(p: &Palette, s: &Settings, cx: &mut App) -> Vec<AnyElement> {
                 ("sort", "tb-sort", "Sırala ve gruplandır", false),
                 ("view", "tb-view", "Görünüm", false),
                 ("preview", "tb-preview", "Önizleme paneli", false),
+                ("phone", "tb-phone", "Telefona gönder", false),
                 ("settings", "tb-settings", "Ayarlar", true),
             ];
             let button_of = |key: &str| BUTTONS.iter().find(|b| b.0 == key).copied();

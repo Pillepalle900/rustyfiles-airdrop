@@ -131,6 +131,8 @@ mod open_rules_page;
 mod ops;
 mod multi_rename;
 mod organizer;
+mod airdrop;
+mod phone;
 #[cfg(windows)]
 mod picker;
 mod nav_touch;

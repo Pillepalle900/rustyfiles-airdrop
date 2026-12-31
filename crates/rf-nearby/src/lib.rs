@@ -12,6 +12,7 @@
 
 mod discovery;
 mod identity;
+pub mod phone;
 mod proto;
 mod tls;
 mod transfer;

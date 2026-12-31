@@ -1,3 +1,19 @@
+> [!IMPORTANT]
+> **Unofficial fork of [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles)** by Özer Güzel (MIT), with AirDrop added for
+> Windows. It is not made, checked or supported by the original author. Everything below this box is the original README; its
+> download buttons, website and donation links lead to the original, without AirDrop.
+>
+> **What this fork adds:** a phone button at the top right. *AirDrop* sends to and receives from iPhones, iPads and Macs nearby; *QR code*
+> offers the selected files to any phone on the same network, Android too. AirDrop is on only while its window is open.
+>
+> **Download:** [rustyfiles-airdrop-setup.exe](https://github.com/Pillepalle900/rustyfiles-airdrop/releases) (Windows x64, not signed). It sets up a Wi-Fi driver and a
+> certificate for it on your PC, needs administrator rights and a [supported Wi-Fi card](https://github.com/zheznanohana/nekodrop/blob/v3.8.6/docs/COMPATIBILITY.md),
+> and is experimental: create a restore point first. Problems with this fork belong in [its own issues](https://github.com/Pillepalle900/rustyfiles-airdrop/issues), not the original's.
+>
+> **Credits:** AirDrop is done by [nekodrop](https://github.com/zheznanohana/nekodrop) 3.8.6 (GPL-2.0, with GPL-3.0 parts), a separate program that the setup
+> installs unchanged; its source code is attached to every release here. [MultiDrop](https://github.com/digitaldanis/multidrop) showed how to work
+> with it (no code taken). See [the notice](packaging/windows/AIRDROP-NOTICE.txt). AirDrop is a trademark of Apple Inc.; this project has nothing to do with Apple.
+
 <p align="center">
   <b>English</b> ·
   <a href="docs/readme/README.zh-CN.md">简体中文</a> ·

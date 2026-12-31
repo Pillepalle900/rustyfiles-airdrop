@@ -1,0 +1,20 @@
+AirDrop in this copy of rustyfiles is done by nekodrop, a separate program that its own setup installs beside rustyfiles.
+
+nekodrop 3.8.6, unchanged, Copyright its authors
+  https://github.com/zheznanohana/nekodrop/tree/v3.8.6
+Licence: GNU General Public License, version 2. Some of its programs have licences of their own, among them:
+  awdld.exe (winawdl / OWL)          GPL-3.0-or-later
+  nekodrop-huaweishare.exe (anDrop)  GPL-3.0
+  TAP-Windows, Wintun                their own licences
+The licence texts are installed with it, in the folder "licenses" of nekodrop's folder.
+All credits: https://github.com/zheznanohana/nekodrop/blob/v3.8.6/docs/CREDITS.md
+
+Source code: nekodrop-3.8.6-source.zip, attached to the same release as this setup:
+  https://github.com/Pillepalle900/rustyfiles-airdrop/releases
+It holds nekodrop's source and that of the parts it is built from, at the versions used.
+
+rustyfiles itself is under the MIT licence (LICENSE), Copyright (c) 2026 Özer Güzel (gelenmedya). This copy is an unofficial fork:
+  https://github.com/Pillepalle900/rustyfiles-airdrop
+It starts nekodrop's programs and talks to them; it contains none of their code. There is no warranty for any of them.
+
+AirDrop, iPhone, iPad and Mac are trademarks of Apple Inc. None of these programs comes from Apple.

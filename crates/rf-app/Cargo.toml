@@ -32,6 +32,8 @@ rf-dialog = { path = "../rf-dialog" }
 rf-archive.workspace = true
 rf-convert.workspace = true
 rf-nearby.workspace = true
+# the QR code of "Send to phone" (MIT, no dependencies)
+qrcodegen = "1.8"
 rf-player.workspace = true
 rustdecoder.workspace = true
 gpui.workspace = true

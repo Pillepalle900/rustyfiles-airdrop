@@ -256,7 +256,7 @@ fn name_of(s: &Settings) -> String {
     std::env::var("COMPUTERNAME").unwrap_or_else(|_| "Windows PC".into())
 }
 
-fn inbox_of(s: &Settings) -> PathBuf {
+pub(crate) fn inbox_of(s: &Settings) -> PathBuf {
     let custom = s.ferry_inbox.trim();
     if !custom.is_empty() {
         return PathBuf::from(custom);

@@ -103,6 +103,11 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
 
+## nekodrop (installed beside rustyfiles by `rustyfiles-airdrop-setup.exe`)
+
+AirDrop is done by nekodrop 3.8.6 (https://github.com/zheznanohana/nekodrop), unchanged and as a program of its own, under the GNU GPL
+version 2, with parts under the GPL version 3 and other licences. See `packaging/windows/AIRDROP-NOTICE.txt`.
+
 ## Lucide icons
 
 The interface embeds selected SVGs from Lucide 1.43.0. The [license and copyright notices](crates/rf-ui/assets/icons/LICENSE-LUCIDE)
